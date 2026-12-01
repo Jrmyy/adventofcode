@@ -157,7 +157,7 @@ $RECYCLE.BIN/
 
 # Package Files #
 *.jar
-adventofcode/kotlin/gradle/wrapper/gradle-wrapper.jar
+kotlin/gradle/wrapper/gradle-wrapper.jar
 *.war
 *.nar
 *.ear
@@ -216,13 +216,12 @@ GitHub.sublime-settings
 .nfs*
 
 # Python
-adventofcode/python/.venv
+python/.venv
 
 # AOC days input files
-adventofcode/go/**/input.txt
-adventofcode/python/**/day*.txt
-adventofcode/kotlin/src/main/resources/**/day*.txt
+go/**/input.txt
+python/**/day*.txt
+kotlin/src/main/resources/**/day*.txt
 
-# AOS volume
-adventofsql/pgdata/
-adventofsql/**/input_*.sql
+### JetBrains template
+.idea/
