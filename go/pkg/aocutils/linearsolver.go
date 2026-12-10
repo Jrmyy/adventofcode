@@ -76,8 +76,7 @@ func LinearSolve(equations []Equation, knownVariables map[string]float64) map[st
 		}
 
 		// Swap rows.
-		matrix[pivotRow], matrix[selected] =
-			matrix[selected], matrix[pivotRow]
+		matrix[pivotRow], matrix[selected] = matrix[selected], matrix[pivotRow]
 
 		// Normalize pivot row.
 		pivot := matrix[pivotRow][col]
